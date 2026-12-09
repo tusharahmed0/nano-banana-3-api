@@ -1,4 +1,4 @@
-# Nano Banana 3 API — Python, Node.js and cURL examples (Gemini Nano Banana 3)
+ # Nano Banana 3 API — Python, Node.js and cURL examples (Gemini Nano Banana 3)
 
 [![Get API key](https://img.shields.io/badge/Get%20API%20key-runblob.io-111827?style=flat-square)](https://runblob.io/?utm_source=github&utm_medium=readme&utm_campaign=nano-banana-3-api&utm_content=badge&utm_term=nano-banana-3-api&rb_cl=gh-nb3-api)
 [![Nano Banana 3](https://img.shields.io/badge/Nano%20Banana%203-coming%20to%20Runblob-f5c518?style=flat-square)](#nano-banana-3-on-runblob)
